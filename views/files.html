@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Список файлов</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}!</span>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/" class="btn">Загрузить файл</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+
+        <h1>Мои файлы</h1>
+        <p>Всего файлов: {{filesCount}}</p>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Оригинальное имя</th>
+                <th>Тип файла</th>
+                <th>Имя на сервере</th>
+                <th>Дата загрузки</th>
+                <th>Путь</th>
+                <th>Действие</th>
+            </tr>
+            {{TABLE_ROWS}}
+        </table>
+
+        <br>
+        <a href="/" class="back-link">Вернуться к загрузке</a>
+</body>
+
+</html>

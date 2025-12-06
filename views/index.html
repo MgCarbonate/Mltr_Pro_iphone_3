@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Загрузка файлов</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}!</span>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <h1>Загрузка файла</h1>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <input type="file" name="filedata"><br><br>
+            <input type="submit" value="Загрузить">
+        </form>
+        <br>
+        <a href="/files">Посмотреть мои файлы</a>
+    </div>
+</body>
+</html>

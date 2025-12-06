@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Файл загружен</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}!</span>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <div class="success-message">
+            <h1>Файл "{{originalname}}" успешно загружен!</h1>
+            <p>Тип файла: {{fileType}}</p>
+            <p>ID в базе данных: {{id}}</p>
+        </div>
+        <a href="/" class="back-link">Вернуться к загрузке</a> 
+        <a href="/files" class="back-link">Посмотреть все файлы</a>
+    </div>
+</body>
+</html>

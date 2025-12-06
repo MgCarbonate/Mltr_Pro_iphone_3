@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редактирование данных</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Редактирование профиля</h1>
+        
+        <div class="current-photo">
+            <h3>Текущее фото:</h3>
+            <img src="{{profilePhoto}}" alt="Текущее фото" class="profile-photo-preview">
+        </div>
+        
+        <form action="/profile/update" method="post" enctype="multipart/form-data" class="profile-edit-form">
+            <div class="form-group">
+                <label for="username">Имя пользователя:</label>
+                <input type="text" id="username" name="username" value="{{username}}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" value="{{email}}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="profilePhoto">Новое фото профиля:</label>
+                <input type="file" id="profilePhoto" name="profilePhoto" accept="image/*">
+                <small>Максимальный размер: 5MB. Допустимые форматы: JPG, PNG, GIF</small>
+            </div>
+            
+            <div class="form-actions">
+                <input type="submit" value="Сохранить изменения" class="btn">
+                <a href="/profile" class="btn cancel-btn">Отмена</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
